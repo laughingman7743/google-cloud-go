@@ -1,5 +1,12 @@
 # Changes
 
+## [1.55.0](https://github.com/googleapis/google-cloud-go/compare/bigtable/v1.54.0...bigtable/v1.55.0) (2026-09-03)
+
+
+### Features
+
+* **bigtable/bttest:** Honor the table's timestamp granularity ([#20456](https://github.com/googleapis/google-cloud-go/issues/20456)) ([0054866](https://github.com/googleapis/google-cloud-go/commit/0054866d52dca8c5d7b0ab7d3de0259e07b88151))
+
 ## [1.54.0](https://github.com/googleapis/google-cloud-go/compare/bigtable/v1.53.0...bigtable/v1.54.0) (2026-09-02)
 
 
